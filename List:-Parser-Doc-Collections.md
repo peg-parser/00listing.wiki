@@ -1,8 +1,8 @@
 ## Lists
 
-- [anisbhsl/sql.peg](https://gist.github.com/anisbhsl/b0026cb9eb5b23d6890b4bf923736e9d)
+- [anisbhsl/sql.peg](https://gist.github.com/anisbhsl/b0026cb9eb5b23d6890b4bf923736e9d) (gist)
 
-> PEG parser for SQL queries (Select and Insert) in Go
+> PEG parser for SQL queries (Select and Insert) in Go (gist)
 
 - [A PEG parser generator for Go](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go)
 
