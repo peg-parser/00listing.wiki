@@ -3,10 +3,10 @@
 ### Link only
 
 - [PEG-SQL](https://gist.github.com/iGarym/28a1365febb3951d992e47694c75d32d) (gist, simple)
+  > peg sql grammar (gist, simple)
 
 - [anisbhsl/sql.peg](https://gist.github.com/anisbhsl/b0026cb9eb5b23d6890b4bf923736e9d) (gist)
-
-> PEG parser for SQL queries (Select and Insert) in Go (gist)
+  > PEG parser for SQL queries (Select and Insert) in Go (gist)
 
 - [A PEG parser generator for Go](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go)
 
