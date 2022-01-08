@@ -8,11 +8,11 @@
 - [anisbhsl/sql.peg](https://gist.github.com/anisbhsl/b0026cb9eb5b23d6890b4bf923736e9d) (gist)
   > PEG parser for SQL queries (Select and Insert) in Go (gist)
 
-- [A PEG parser generator for Go](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go)
-
 - [Sqllite PEG parser to support BigQuery SQL syntax](https://stackoverflow.com/questions/50249374/sqllite-peg-parser-to-support-bigquery-sql-syntax/) (stackoverflow-question)
 
 ### With Details
+
+- [A PEG parser generator for Go](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go)
 
 - [A PEG parser generator for Go - reddit](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go---reddit)
 
