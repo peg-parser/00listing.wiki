@@ -1,18 +1,23 @@
 ## Lists
 
+### Link only
+
 - [anisbhsl/sql.peg](https://gist.github.com/anisbhsl/b0026cb9eb5b23d6890b4bf923736e9d) (gist)
 
 > PEG parser for SQL queries (Select and Insert) in Go (gist)
 
 - [A PEG parser generator for Go](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go)
 
-- [A PEG parser generator for Go - reddit](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go---reddit)
-
 - [Sqllite PEG parser to support BigQuery SQL syntax](https://stackoverflow.com/questions/50249374/sqllite-peg-parser-to-support-bigquery-sql-syntax/)
 
-- [Simple SQL Parser](https://medium.com/@taozhi8833998/simple-sql-parser-d7a5c9c36254)
-
 - [PEG-SQL](https://gist.github.com/iGarym/28a1365febb3951d992e47694c75d32d)
+
+### With Details
+
+- [A PEG parser generator for Go - reddit](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go---reddit)
+
+- [Simple SQL Parser](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#simple-sql-parser)
+
 
 
 ## Details
@@ -32,3 +37,13 @@
     * Failure to parse my .peg grammar with no indication where the error occurred.
     * Generated invalid code with a switch on a byte with a case of '<nil>'.
     * The source is ... very difficult to comprehend. I tried to write some patches but gave up :(
+
+### [Simple SQL Parser](https://medium.com/@taozhi8833998/simple-sql-parser-d7a5c9c36254)
+
+We developed a simple [SQL parser](https://github.com/taozhi8833998/node-sql-parser). Nodejs is the main language that I used to develop, so we choose the [peg.js](https://pegjs.org/):  
+
+We separate the authority into three parts: take the table authority as an example, the column authority is similar
+
+* SQL type: it could be _select_, _update_, _insert_ or _delete_
+* database name: it could be null or string indicate the database name the SQL visited
+* table name: the table name that the SQL visited
