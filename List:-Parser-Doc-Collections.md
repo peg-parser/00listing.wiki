@@ -10,7 +10,7 @@
 
 - [A PEG parser generator for Go](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go)
 
-- [Sqllite PEG parser to support BigQuery SQL syntax](https://stackoverflow.com/questions/50249374/sqllite-peg-parser-to-support-bigquery-sql-syntax/)
+- [Sqllite PEG parser to support BigQuery SQL syntax](https://stackoverflow.com/questions/50249374/sqllite-peg-parser-to-support-bigquery-sql-syntax/) (stackoverflow-question)
 
 ### With Details
 
