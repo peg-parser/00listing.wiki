@@ -10,6 +10,19 @@
 
 - [Sqllite PEG parser to support BigQuery SQL syntax](https://stackoverflow.com/questions/50249374/sqllite-peg-parser-to-support-bigquery-sql-syntax/) (stackoverflow-question)
 
+
+### With Details
+
+- [A PEG parser generator for Go](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go)
+
+- [A PEG parser generator for Go - reddit](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go---reddit)
+
+- [Simple SQL Parser](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#simple-sql-parser)
+
+
+
+## Details
+
 ### Any good lexer libraries out there?
 https://www.reddit.com/r/golang/comments/8gdewx/any_good_lexer_libraries_out_there/
 
@@ -38,18 +51,6 @@ Rob Pike's talk is what I based my old lexer on. It's great when you're implemen
 **Dummies102** 4 yr. ago
 
 I have to recommend a PEG parser. I've used https://github.com/mna/pigeon with some success. Very easy to use. It's not quite what you're asking for, but unless you need left-recursion, it should probably work.
-
-### With Details
-
-- [A PEG parser generator for Go](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go)
-
-- [A PEG parser generator for Go - reddit](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go---reddit)
-
-- [Simple SQL Parser](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#simple-sql-parser)
-
-
-
-## Details
 
 ### [A PEG parser generator for Go](https://www.0value.com/a-peg-parser-generator-for-go)
 
