@@ -10,6 +10,35 @@
 
 - [Sqllite PEG parser to support BigQuery SQL syntax](https://stackoverflow.com/questions/50249374/sqllite-peg-parser-to-support-bigquery-sql-syntax/) (stackoverflow-question)
 
+### Any good lexer libraries out there?
+https://www.reddit.com/r/golang/comments/8gdewx/any_good_lexer_libraries_out_there/
+
+I'm rewriting one of my applications and don't want to reuse my old, clunky, hand-written lexer. Is there a good library out there for writing some fairly complicated grammars?
+
+I've found https://github.com/alecthomas/participle, but am having trouble figuring out how to use it. Also not a big fan of using tags/reflection.
+
+Are there any other libraries out there for lexing and generating tokens? The grammar doesn't really matter.
+
+**Bake_Jailey** 4 yr. ago
+
+To give you more things to look at:
+
+- Rob Pike's lexer talk: https://www.youtube.com/watch?v=HxaD_trXwRE
+- Some parser/lexer libraries:
+  * https://github.com/goccmack/gocc
+  * https://github.com/pointlander/peg
+  * https://github.com/prataprc/goparsec
+
+Some of that might be useful, but some not. gocc is great, and does let you generate just a lexer.
+
+**ChrisTrenkamp** OP 4 yr. ago
+
+Rob Pike's talk is what I based my old lexer on. It's great when you're implementing your own grammars, but when you're implementing a spec, you need something to verify you've implemented it correctly.
+
+**Dummies102** 4 yr. ago
+
+I have to recommend a PEG parser. I've used https://github.com/mna/pigeon with some success. Very easy to use. It's not quite what you're asking for, but unless you need left-recursion, it should probably work.
+
 ### With Details
 
 - [A PEG parser generator for Go](https://github.com/peg-parser/00listing/wiki/List%3A-Parser-Doc-Collections/_edit#a-peg-parser-generator-for-go)
